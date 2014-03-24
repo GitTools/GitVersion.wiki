@@ -1,7 +1,8 @@
 This page contains different GitFlow scenarios and shows the versions which GitVersion will Generate for each.
 
 [Minor Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#minor-release)  
-[Major Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#major-release)
+[Major Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#major-release)  
+[Patch Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#patch-release)
 
 # Minor Release
 ![Minor Release Flow](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=cGFydGljaXBhbnQgZmVhdHVyZUFiYwoACwxkZXZlbG9wAAcNcmVsZWFzZS0xLjMuMAptYXN0ZXIgLT4gAAQGOiB0YWcgMS4yAA8NAEEHOiBtZXJnZQoAUAcgLT4Abgs6IGJyYW5jaAoAgQIKABEQY29tbWl0Cm5vdGUgb3ZlcgAxDQCBCwUuMS1QdWxsUmVxdWVzdDIADj4yADAcAIFEDwCBCgoAgWMJAD0IdW5zdGFibACBag0AgjgNAIFxCQCBTwoAEQ8AgmcFLWJldGEuMQCCMgwAgk8JAIIJEQB3DzMAfAoAgzMNAHkTAIJUEQByGjIAOxIAg34IAINkBSBhbmQAhAsFAIQfBwCELQYAgzUKAIQrCACERQYAgQgRAII_JDQAg28FAIJbCA&s=modern-blue)
