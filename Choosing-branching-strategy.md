@@ -1,4 +1,7 @@
-GitFlow is a great git branching strategy, it gives you a great structure to manage releases, hotfixes if you are working in a more traditional way.
+Here is some guidance for how to choose your branching strategy. Remember that if you tag appropriately you can always transition between GitHubFlow and GitFlow as needed.
+
+1. Until you reach 1.0.0 always use GitHubFlow
+2. As you reach 1.0.0 use the guide below to pick the best strategy for your needs
 
 Here is our simple guide to branching strategies:
 
