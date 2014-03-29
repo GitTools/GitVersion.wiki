@@ -2,7 +2,7 @@ This page contains different GitFlow scenarios and shows the versions which GitV
 
 [Minor Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#minor-release)  
 [Major Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#major-release)  
-[Patch Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#patch-release)
+[Patch Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#patch-release)  
 [Hotfix previous version](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#hotfix-old-version)
 
 # Minor Release
