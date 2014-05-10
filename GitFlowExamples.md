@@ -3,7 +3,8 @@ This page contains different GitFlow scenarios and shows the versions which GitV
 [Minor Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#minor-release)  
 [Major Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#major-release)  
 [Patch Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#patch-release)  
-[Hotfix previous version](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#hotfix-old-version)
+[Hotfix previous version](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#hotfix-old-version)  
+[Feature Branches](
 
 # Minor Release
 ![Minor Release Flow](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=cGFydGljaXBhbnQgZmVhdHVyZUFiYwoACwxkZXZlbG9wAAcNcmVsZWFzZS0xLjMuMAptYXN0ZXIgLT4gAAQGOiB0YWcgMS4yAA8NAEEHOiBtZXJnZQpub3RlIG92ZXIADwoASQUuMC11bnN0YWJsZQoAdAcgLT4AgRILOiBicmFuY2gANwsAEQxPcGVuIFB1bGwgUmVxdWVzdCAjMgAUFwCBOQUtUHVsbAAkBy4yKzAKAIF9CgBoEGNvbW1pdAAiKzEAPg8AgXUOIC0tbm8tZmYAgXEaMwCBdhUAgnANAIF7EwARDwCBYAZiZXRhLjErMACCSAwAgwkJAIFIEQCDBA80AIMJCgCDbQ0AexMAghMRAHIcMQAuIQCEQwYAgTcKAIFCJTIARRQAhRMIAIJ1BmFuZACFIAUAhTQHAIVCBgCFCQoAhUAIAIVaBgCBYxEAgxwsNC4wLjIAhUoJ&s=modern-blue)
@@ -22,3 +23,6 @@ This page contains different GitFlow scenarios and shows the versions which GitV
   2. If refactoring has taken place to make the 1.3.1 fix incompatible with 2.0.0 then you will not be able to merge, so don't
   3. Assuming you can not merge the fix across, make the fix again on the 2.0.0 code base
   4. Notice both hotfix branches are deleted, only the support branch lives 
+
+# Feature Branches
+![Feature Branches](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=cGFydGljaXBhbnQgZmVhdHVyZUFiYwoACwxkZXZlbG9wAAcNcmVsZWFzZS0yLjAuMAptYXN0ZXIgLT4gAAQGOiB0YWcgMS4yAA8NAEEHOiBtZXJnZQpub3RlIG92ZXIADwoxLjMuMC4wLXVuc3RhYmxlCgB0ByAtPgCBEgs6IGJyYW5jaAA3CwARDE9wZW4gUHVsbCBSZXF1c3QgIzIAExcAZwhQdWxsUmVxdWVzdDIKAIF7CgBmEGNvbW1pdAAvHTEAAUsyAHwcAIIkKDIAgjcVAIMxDQCCPBMAEQ8Ag2AFLWJldGEuMSswAA4aU2VtVmVyIHdpdGggR2l0IEZsb3cgbWVhbnMgYQCEKgggXG4AgzgGIGZvciBhIG1ham9yIGJyZWFraW5nIGNoYW5nZSBidWdcbmZpeGVzIGFuZCBtaW5vcgAVB3Mgc3RpbGwgaGFwcGVuIG9uXG4AhRkIAIQjCwCEYwkAgyQRAIReDzMAhGMKAIVHDQCCFBMAg28RAIILHDEALiF0YWcAgk0NAIJbJTIARRQAhm0IAIZTBQCCLAV0YWcAhwQHAIM3BgCGYgsAhxoIAIc0BgCBYxEAhxcO&s=modern-blue)
