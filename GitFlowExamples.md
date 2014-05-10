@@ -4,7 +4,7 @@ This page contains different GitFlow scenarios and shows the versions which GitV
 [Major Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#major-release)  
 [Patch Release](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#patch-release)  
 [Hotfix previous version](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#hotfix-old-version)  
-[Feature Branches](
+[Feature Branches](https://github.com/Particular/GitVersion/wiki/GitFlowExamples#feature-branches)  
 
 # Minor Release
 ![Minor Release Flow](http://www.websequencediagrams.com/cgi-bin/cdraw?lz=cGFydGljaXBhbnQgZmVhdHVyZUFiYwoACwxkZXZlbG9wAAcNcmVsZWFzZS0xLjMuMAptYXN0ZXIgLT4gAAQGOiB0YWcgMS4yAA8NAEEHOiBtZXJnZQpub3RlIG92ZXIADwoASQUuMC11bnN0YWJsZQoAdAcgLT4AgRILOiBicmFuY2gANwsAEQxPcGVuIFB1bGwgUmVxdWVzdCAjMgAUFwCBOQUtUHVsbAAkBy4yKzAKAIF9CgBoEGNvbW1pdAAiKzEAPg8AgXUOIC0tbm8tZmYAgXEaMwCBdhUAgnANAIF7EwARDwCBYAZiZXRhLjErMACCSAwAgwkJAIFIEQCDBA80AIMJCgCDbQ0AexMAghMRAHIcMQAuIQCEQwYAgTcKAIFCJTIARRQAhRMIAIJ1BmFuZACFIAUAhTQHAIVCBgCFCQoAhUAIAIVaBgCBYxEAgxwsNC4wLjIAhUoJ&s=modern-blue)
