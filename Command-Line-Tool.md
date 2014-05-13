@@ -18,3 +18,48 @@ Available on [Chocolatey](http://chocolatey.org) under [GitVersion](http://choco
     /execargs  Arguments for the executable specified by /exec
     /proj      Build a msbuild file, GitVersion variables will be passed as msbuild properties
     /projargs  Additional arguments to pass to msbuild
+
+## Examples
+### Directly on Build Server
+If you would only like to use GitVersion on your build server, then simply put it as your first built step and it will make a heap of [variables](https://github.com/Particular/GitVersion/wiki/Variables) for you to use. GitVersion will set the build number in TeamCity automatically (when the /output buildserver switch is used).
+
+In teamcity you can use:
+
+**Executable:** GitVersion.exe
+**Arguments:** /output buildserver /updateassemblyinfo
+
+Then in your build parameters simply [add a placeholder](https://github.com/Particular/GitVersion/wiki/Variables#recommended-teamcity-setup) of the GitVersion variables you would like to use.
+
+GitVersion writes system parameters into TeamCity, so they will automatically be passed to your build scripts to use.
+
+### Consume GitVersion from build scripts
+The default behaviour of GitVersion is to output a JSON representation of all the available variables. Here is an example from the GitVersion repo
+
+    c:\...\GitVersion [release-1.0.0]> .\GitVersion.exe
+    {
+      "Major":1,
+      "Minor":0,
+      "Patch":0,
+      "PreReleaseTag":"beta.1",
+      "PreReleaseTagWithDash":"-beta.1",
+      "BuildMetaData":431,
+      "FullBuildMetaData":"431.Branch.release-1.0.0.Sha.c1b1f80cd5e3e8182aa208163e40b4df66461226",
+      "MajorMinorPatch":"1.0.0",
+      "SemVer":"1.0.0-beta.1",
+      "LegacySemVer":"1.0.0-beta1",
+      "LegacySemVerPadded":"1.0.0-beta0001",
+      "AssemblySemVer":"1.0.0.0",
+      "FullSemVer":"1.0.0-beta.1+431",
+      "InformationalVersion":"1.0.0-beta.1+431.Branch.release-1.0.0.Sha.c1b1f80cd5e3e8182aa208163e40b4df66461226",
+      "ClassicVersion":"1.0.0.431",
+      "ClassicVersionWithTag":"1.0.0.431-beta.1",
+      "BranchName":"release-1.0.0",
+      "Sha":"c1b1f80cd5e3e8182aa208163e40b4df66461226",
+      "AssemblyVersion":"1.0.0.0",
+      "AssemblyFileVersion":"1.0.0.0",
+      "OriginalRelease":"c1b1f80cd5e3e8182aa208163e40b4df66461226.2014-05-11 08:42:24Z"
+    }
+
+Simply call this from your build script, then extract the information you need. If you are using Rake, make sure you check out our Gem which packages the command line version. 
+
+An example of the command line version being used from a Rake build script is [Shouldly/version.rake](https://github.com/shouldly/shouldly/blob/master/build/rakelib/version.rake)
