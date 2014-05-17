@@ -1,4 +1,4 @@
-This is a quick breakdown of the reasons why GitVersion is better than some other approaches
+This is a quick breakdown of the reasons why GitVersion is better than some **other approaches**
 
 ## Version.txt/Version in build script
  - When releasing, tagging the commit which was released *will* cause a version bump for the next build
