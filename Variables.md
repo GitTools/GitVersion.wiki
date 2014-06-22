@@ -12,10 +12,10 @@ Out of the box we have:
  - **BranchName** - The branch GitVersion was run against
  - **Sha** - The git sha of the HEAD at the time GitVersion was run
  - **MajorMinorPatch** - Just `{major}.{minor}.{patch}`
- - **SemVer** - `{major}.{minor}.{patch}-{tag}` i.e `1.2.3+beta.1`
- - **LegacySemVer** - Same as above, but in a SemVer v1 compatible format. i.e `1.2.3+beta1`
- - **LegacySemVerPadded** - Above cannot be sorted if the release number is > 10. i.e 1.2.3+beta10 < i.e 1.2.3+beta2. This will be `1.2.3+beta0010`
- - **FullSemVer** - `{major}.{minor}.{patch}-{PreReleaseTag}+{BuildMetaData}` i.e `1.2.3+beta.1`
+ - **SemVer** - `{major}.{minor}.{patch}-{tag}` i.e `1.2.3-beta.1`
+ - **LegacySemVer** - Same as above, but in a SemVer v1 compatible format. i.e `1.2.3-beta1`
+ - **LegacySemVerPadded** - Above cannot be sorted if the release number is > 10. i.e 1.2.3-beta10 < i.e 1.2.3-beta2. This will be `1.2.3-beta0010`
+ - **FullSemVer** - `{major}.{minor}.{patch}-{PreReleaseTag}+{BuildMetaData}` i.e `1.2.3-beta.1`
  - **AssemblySemVer** - A four part version number for using in assembly version. Just appends a `.0` on the end of {SemVer}
  - **ClassicVersion** - Promotes the build metadata to a version, i.e 1.2.3+4 -> 1.2.3.4
  - **ClassicVersionWithTag** - Same as above, except includes the SemVer tag
