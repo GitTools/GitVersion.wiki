@@ -9,4 +9,5 @@ Make sure there is a tag somewhere on master named `v1.2.3` before HEAD (change 
  * `<branchname>` is the name of the branch you are on.
  * `<commithash>` is the commit hash of `HEAD`.
 
-Continue working as usual and when you release/deploy, tag the branch/release `v1.2.4`, which iw
+Continue working as usual and when you release/deploy, tag the branch/release `v1.2.4`.
+
