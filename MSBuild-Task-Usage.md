@@ -4,6 +4,11 @@ Available on [Nuget](https://www.nuget.org) under [GitVersionTask](https://www.n
 
     Install-Package GitVersionTask
 
+Remove the `Assembly*Version` attributes from your `Properties\AssemblyInfo.cs` file. Sample default:
+
+    [assembly: AssemblyVersion("1.0.0.0")]
+    [assembly: AssemblyFileVersion("1.0.0.0")]
+
 Make sure there is a tag somewhere on master named `v1.2.3` before `HEAD` (change the numbers as desired).  Now when you build, the assembly will be stamped with FileVersion `1.2.4.0` and have a ProductVersion of `1.2.4+<commitcount>.Branch.<branchname>.Sha.<commithash>` where:
  * `<commitcount>` is the number of commits between the `v1.2.3` tag and `HEAD`.
  * `<branchname>` is the name of the branch you are on.
