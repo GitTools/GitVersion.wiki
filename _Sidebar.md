@@ -6,6 +6,7 @@
  - [Jake's Typical Teamcity Setup](http://jake.ginnivan.net/blog/2014/07/09/my-typical-teamcity-build-setup/)
 
 [Intro to Semantic Versioning](https://github.com/Particular/GitVersion/wiki/Intro-to-Semantic-Versioning)  
+[Bumping Versions](https://github.com/Particular/GitVersion/wiki/Bumping-versions)  
 [FAQ](https://github.com/Particular/GitVersion/wiki/FAQ)  
 [Why GitVersion](https://github.com/Particular/GitVersion/wiki/Advantages-of-GitVersion)  
 [GitVersion Variables](https://github.com/Particular/GitVersion/wiki/Variables)  
