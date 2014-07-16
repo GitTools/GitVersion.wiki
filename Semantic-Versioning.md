@@ -3,9 +3,9 @@ For the official Semantic Version docs head to [semver.org](http://semver.org), 
 ## Why SemVer
 Quick reason is to solve two problems, Version Lock and Version promiscuity. To explain these things lets imagine the scenario where I am building an app which authenticates with facebook (v1.0.0) and twitter (v1.0.0). Both the facebook and twitter libraries use a json library (v1.0.0).
 
-Version lock is when we rely on absolute versions, both FacebookApi and TwitterApi rely on v1.0.0 of JsonLibrary. JsonLibrary v1.1 comes out and FacebookApidecides to upgrade. If our dependency management relies on exact versions we cannot upgrade our application to use FacebookApi because twitter references v1.0.0. The only way we can upgrade is if TwitterApi also upgrades to v1.0 of JsonLibrary.
+Version lock is when we rely on absolute versions, both **FacebookApi** and **TwitterApi** rely on _v1.0.0_ of **JsonLibrary**. **JsonLibrary** _v1.1_ comes out and **FacebookApi** decides to upgrade. If our dependency management relies on exact versions we cannot upgrade our application to use **FacebookApi** because **TwitterApi** references _v1.0.0_. The only way we can upgrade is if **TwitterApi** also upgrades to _v1.0_ of **JsonLibrary**.
 
-Version Promiscuity is the opposite problem, JsonLibrary releases v1.1 with some breaking changes then we will just upgrade an TwitterApi will break unexpectedly.
+Version Promiscuity is the opposite problem, **JsonLibrary** releases _v1.1_ with some breaking changes then we will just upgrade an **TwitterApi** will break unexpectedly.
 
 SemVer introduces conventions about breaking changes into our version numbers so we can safely upgrade dependencies without fear of unexpected breaking changes while still allowing us to upgrade downstream libraries to get new features and bug fixes.
 
