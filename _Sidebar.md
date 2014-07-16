@@ -3,6 +3,7 @@
  - [Command Line Tool Usage](https://github.com/Particular/GitVersion/wiki/Command-Line-Tool)
  - [Ruby Gem Usage](https://github.com/Particular/GitVersion/wiki/Ruby-Gem)
  - [NuGet Library Usage](https://github.com/Particular/GitVersion/wiki/GitVersion-NuGet-Library)
+ - [Jake's Typical Teamcity Setup](http://jake.ginnivan.net/blog/2014/07/09/my-typical-teamcity-build-setup/)
 
 [Intro to Semantic Versioning](https://github.com/Particular/GitVersion/wiki/Intro-to-Semantic-Versioning)  
 [FAQ](https://github.com/Particular/GitVersion/wiki/FAQ)  
