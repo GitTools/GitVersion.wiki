@@ -3,14 +3,17 @@
  - [Command Line Tool Usage](https://github.com/Particular/GitVersion/wiki/Command-Line-Tool)
  - [Ruby Gem Usage](https://github.com/Particular/GitVersion/wiki/Ruby-Gem)
  - [NuGet Library Usage](https://github.com/Particular/GitVersion/wiki/GitVersion-NuGet-Library)
+
 [Intro to Semantic Versioning](https://github.com/Particular/GitVersion/wiki/Intro-to-Semantic-Versioning)  
 [FAQ](https://github.com/Particular/GitVersion/wiki/FAQ)  
 [Why GitVersion](https://github.com/Particular/GitVersion/wiki/Advantages-of-GitVersion)  
 [GitVersion Variables](https://github.com/Particular/GitVersion/wiki/Variables)  
-[Choosing a branching strategy](https://github.com/Particular/GitVersion/wiki/Choosing-branching-strategy)  
+[Choosing a branching strategy](https://github.com/Particular/GitVersion/wiki/Choosing-branching-strategy) 
+ 
 **GitFlow**  
  - [Intro](https://github.com/Particular/GitVersion/wiki/GitFlow)
  - [Examples](https://github.com/Particular/GitVersion/wiki/GitFlowExamples)
+
 **GitHubFlow**  
  - [Intro](https://github.com/Particular/GitVersion/wiki/GitHubFlow)  
  - [Examples](https://github.com/Particular/GitVersion/wiki/GitHubFlowExamples)
