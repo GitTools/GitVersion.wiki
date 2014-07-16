@@ -32,8 +32,3 @@ If you want more control or options, we have quite a few:
  - **AssemblyVersion** - 
  - **AssemblyFileVersion** -
  - **OriginalRelease** - 
-
-## Recommended TeamCity Setup
-If you add GitVersion variable placeholders in your Root project in TeamCity, then you can reference GitVersion variables easily from any project without having to create placeholders each time
-
-// TODO Add instructions
