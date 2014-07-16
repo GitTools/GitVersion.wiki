@@ -8,9 +8,9 @@
 [Why GitVersion](https://github.com/Particular/GitVersion/wiki/Advantages-of-GitVersion)  
 [GitVersion Variables](https://github.com/Particular/GitVersion/wiki/Variables)  
 [Choosing a branching strategy](https://github.com/Particular/GitVersion/wiki/Choosing-branching-strategy)  
-**GitFlow**
+**GitFlow**  
  - [Intro](https://github.com/Particular/GitVersion/wiki/GitFlow)
  - [Examples](https://github.com/Particular/GitVersion/wiki/GitFlowExamples)
-**GitHubFlow**
+**GitHubFlow**  
  - [Intro](https://github.com/Particular/GitVersion/wiki/GitHubFlow)  
  - [Examples](https://github.com/Particular/GitVersion/wiki/GitHubFlowExamples)
