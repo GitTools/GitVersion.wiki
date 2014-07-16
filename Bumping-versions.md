@@ -8,3 +8,7 @@ Because it only is used when the NextVersion.txt version is higher, once tags an
 ## Release branches
 The second way is to use release branches, they can be used with both GitFlow and GitHubFlow. 
 
+![Release Branches](https://raw.githubusercontent.com/Particular/GitVersion/gh-pages/images/ReleaseBranches.png)  
+Blue boxes are Git tags  
+Orange are branch tip's  
+The blue text is the version GitVersion will produce
