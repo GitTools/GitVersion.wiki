@@ -25,3 +25,5 @@ include GitVersion
 
 puts git_version('C:/read/info/from/another/repository').sha
 ```
+
+**Note:** Mono is not currently supported due to downstream dependencies on libgit2. The Gem can only be used with the .NET framework
