@@ -4,7 +4,7 @@ Semantic Versioning is **release** based. This means that the version only incre
 
 In short, you should **not** use the TeamCity NuGet feed and GitVersion. 
 
-The supported GitVersion workflow is that **all** packages that will be installed should be released and tagged. This means if you want private releases to test, you simply push your NuGet packages to a private MyGet feed. Once you are happy you can then publish the same package to the official NuGet feed.
+The supported GitVersion workflow is that **all** packages that will be installed should be released and tagged. This means if you want private releases to test, you simply push your NuGet packages to a private MyGet feed. Once you are happy you can then publish the same package to the official NuGet feed. Once a commit is tagged, GitVersion will automatically bump the version appropriately.
 
 If you do not want to release privately, simply push the package created by your CI build to the official NuGet feed and tag the commit it was built from.
 
