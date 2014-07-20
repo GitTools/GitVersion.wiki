@@ -1,0 +1,1 @@
+If you currently use the TeamCity NuGet feed to consume packages from a CI feed then you will hit an issue with GitVersion building the same version of your packages multiple times. This is *expected* behavior.
