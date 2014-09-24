@@ -1,8 +1,8 @@
 If you want a command line version installed on your machine then you can use [Chocolatey](http://chocolatey.org) to install GitVersion
 
-Available on [Chocolatey](http://chocolatey.org) under [GitVersion](http://chocolatey.org/packages/GitVersion)
+Available on [Chocolatey](http://chocolatey.org) under [GitVersion.Portable](http://chocolatey.org/packages/GitVersion.Portable)
 
-    cinst GitVersion
+    choco install GitVersion.Portable
 
 ## Usage
     GitVersion [path] [/l logFilePath]
@@ -26,7 +26,7 @@ If you would only like to use GitVersion on your build server, then simply put i
 In teamcity you can use:
 
 **Executable:** GitVersion.exe
-**Arguments:** /output buildserver /updateassemblyinfo
+**Arguments:** /output buildserver /updateassemblyinfo true
 
 Then in your build parameters simply [add a placeholder](https://github.com/Particular/GitVersion/wiki/Variables#recommended-teamcity-setup) of the GitVersion variables you would like to use.
 
