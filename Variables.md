@@ -29,6 +29,4 @@ If you want more control or options, we have quite a few:
  - **PreReleaseTag** - Just the SemVer tag
  - **PreReleaseTagWithDash** - Same as above, prefixed with a `-`
  - **InformationalVersion** - {MajorMinorPatch}-{FullBuildMetaData}
- - **AssemblyVersion** - 
- - **AssemblyFileVersion** -
  - **OriginalRelease** - 
