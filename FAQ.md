@@ -1,6 +1,6 @@
 ## Running inside TeamCity
 
-* Make sure to use agent checkouts
+* Make sure to use **agent checkouts** (required, server checkouts do not copy the needed `.git` directory)
 * For the moment you need to promote the `%teamcity.build.vcs.branch.{configurationid}%` build parameter to an environment variable with the same name for pull requests to be handled correctly
 * We update the TC build number to the GFV number automatically
 * We output the individual values of the GFV version as the build parameter: `GitVersion.*` (Eg: `GitVersion.Major`) if you need access to them in your build script 
