@@ -37,30 +37,31 @@ GitVersion writes system parameters into TeamCity, so they will automatically be
 ### Consume GitVersion from build scripts
 The default behaviour of GitVersion is to output a JSON representation of all the available variables. Here is an example from the GitVersion repo
 
-    c:\...\GitVersion [release-1.0.0]> .\GitVersion.exe
-    {
-      "Major":1,
-      "Minor":0,
-      "Patch":0,
-      "PreReleaseTag":"beta.1",
-      "PreReleaseTagWithDash":"-beta.1",
-      "BuildMetaData":431,
-      "FullBuildMetaData":"431.Branch.release-1.0.0.Sha.c1b1f80cd5e3e8182aa208163e40b4df66461226",
-      "MajorMinorPatch":"1.0.0",
-      "SemVer":"1.0.0-beta.1",
-      "LegacySemVer":"1.0.0-beta1",
-      "LegacySemVerPadded":"1.0.0-beta0001",
-      "AssemblySemVer":"1.0.0.0",
-      "FullSemVer":"1.0.0-beta.1+431",
-      "InformationalVersion":"1.0.0-beta.1+431.Branch.release-1.0.0.Sha.c1b1f80cd5e3e8182aa208163e40b4df66461226",
-      "ClassicVersion":"1.0.0.431",
-      "ClassicVersionWithTag":"1.0.0.431-beta.1",
-      "BranchName":"release-1.0.0",
-      "Sha":"c1b1f80cd5e3e8182aa208163e40b4df66461226",
-      "AssemblyVersion":"1.0.0.0",
-      "AssemblyFileVersion":"1.0.0.0",
-      "OriginalRelease":"c1b1f80cd5e3e8182aa208163e40b4df66461226.2014-05-11 08:42:24Z"
-    }
+```json
+{
+  "Major":1,
+  "Minor":0,
+  "Patch":0,
+  "PreReleaseTag":"beta.1",
+  "PreReleaseTagWithDash":"-beta.1",
+  "BuildMetaData":431,
+  "FullBuildMetaData":"431.Branch.release-1.0.0.Sha.c1b1f80cd5e3e8182aa208163e40b4df66461226",
+  "MajorMinorPatch":"1.0.0",
+  "SemVer":"1.0.0-beta.1",
+  "LegacySemVer":"1.0.0-beta1",
+  "LegacySemVerPadded":"1.0.0-beta0001",
+  "AssemblySemVer":"1.0.0.0",
+  "FullSemVer":"1.0.0-beta.1+431",
+  "InformationalVersion":"1.0.0-beta.1+431.Branch.release-1.0.0.Sha.c1b1f80cd5e3e8182aa208163e40b4df66461226",
+  "ClassicVersion":"1.0.0.431",
+  "ClassicVersionWithTag":"1.0.0.431-beta.1",
+  "BranchName":"release-1.0.0",
+  "Sha":"c1b1f80cd5e3e8182aa208163e40b4df66461226",
+  "AssemblyVersion":"1.0.0.0",
+  "AssemblyFileVersion":"1.0.0.0",
+  "OriginalRelease":"c1b1f80cd5e3e8182aa208163e40b4df66461226.2014-05-11 08:42:24Z"
+}
+```
 
 Simply call this from your build script, then extract the information you need. If you are using Rake, make sure you check out our Gem which packages the command line version. 
 
