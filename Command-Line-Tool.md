@@ -23,10 +23,12 @@ Available on [Chocolatey](http://chocolatey.org) under [GitVersion.Portable](htt
 ### Directly on Build Server
 If you would only like to use GitVersion on your build server, then simply put it as your first built step and it will make a heap of [variables](https://github.com/Particular/GitVersion/wiki/Variables) for you to use. GitVersion will set the build number in TeamCity automatically (when the /output buildserver switch is used).
 
-In teamcity you can use:
+In [TeamCity](https://www.jetbrains.com/teamcity/) you can create a build step as follows:
 
-**Executable:** GitVersion.exe
-**Arguments:** /output buildserver /updateassemblyinfo true
+* **Runner type:** Command Line
+* **Run:** Executable with parameters
+* **Command executable:**  `GitVersion.exe`
+* **Command parameters:** `/output buildserver /updateassemblyinfo true`
 
 Then in your build parameters simply [add a placeholder](https://github.com/Particular/GitVersion/wiki/Variables#recommended-teamcity-setup) of the GitVersion variables you would like to use.
 
