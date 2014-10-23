@@ -34,6 +34,8 @@ Then in your build parameters simply [add a placeholder](https://github.com/Part
 
 GitVersion writes system parameters into TeamCity, so they will automatically be passed to your build scripts to use.
 
+**NOTE:** You also have the option of using a [TeamCity Meta Runner for GitVersion](https://github.com/JetBrains/meta-runner-power-pack/tree/master/gitversion).
+
 ### Consume GitVersion from build scripts
 The default behaviour of GitVersion is to output a JSON representation of all the available variables. Here is an example from the GitVersion repo
 
