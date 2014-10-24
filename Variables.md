@@ -5,8 +5,8 @@ In TeamCity variables will be set as `system.GitVersion.<variablename>`. This me
 You are probably after one of these variables, but we have an extended list below:
 
  - **FullSemVer** - Use this for your build numbers - i.e `1.2.3-beta.1+5`
- - **AssemblySemVer** - Use this for [`AssemblyVersio`](http://msdn.microsoft.com/en-us/library/system.reflection.assemblyversionattribute.aspx) in .NET assemblies
- - **InformationalVersion** - Use this for [`AssemblyInformationalVersion`](http://msdn.microsoft.com/en-us/library/system.reflection.assemblyinformationalversionattribute.aspx) in .net assemblies
+ - **AssemblySemVer** - Use this for [`AssemblyVersion`](http://msdn.microsoft.com/en-us/library/system.reflection.assemblyversionattribute.aspx) in .NET assemblies
+ - **InformationalVersion** - Use this for [`AssemblyInformationalVersion`](http://msdn.microsoft.com/en-us/library/system.reflection.assemblyinformationalversionattribute.aspx) in .NET assemblies. Returns `{major}.{minor}.{patch}+{fullbuildmetadata}`.
  - **NuGetVersion** - Use this for your [NuGet](http://www.nuget.org/) packages
 
 If you want more control or options, we have quite a few:
