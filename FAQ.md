@@ -9,7 +9,7 @@
 * Add dummy [parameter](http://confluence.jetbrains.com/display/TCD8/Configuring+Build+Parameters) to 
 the project called `GitVersion.NugetVersion`. If many of your projects uses git-flow and SemVer you
 can add the parameter to the "root-project" (TeamCity 8.x+)
-* Then setup you nuget pack build set the "version" to `%GitVersion.NugetVersion%`
+* Then setup you nuget pack build set the "version" to `%GitVersion.NuGetVersion%`
 
 ### When TeamCity -> GitHub can't use https
 
