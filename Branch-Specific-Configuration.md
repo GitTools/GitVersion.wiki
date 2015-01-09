@@ -1,0 +1,1 @@
+Everyone has different requirements, GitVersion v3.0 introduces configuration settings per branch to make GitVersion work the way you want.
