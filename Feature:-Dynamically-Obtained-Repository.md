@@ -6,13 +6,15 @@ _But did you know_ that in some circumstances, you may find that when your code 
 
 For an example of one such circumstance, you can have a read about [Team City's checkout mode: Automatically on Server](https://confluence.jetbrains.com/display/TCD7/VCS+Checkout+Mode) 
 
-So `how is GitVersion meant to work in that scenario?` - well it needs to be able to obtain a copy of the Git repo on the fly and not rely on the build system making one locally available.. and that't what this feature enables.
+So `how is GitVersion meant to work in that scenario?` - well it needs to be able to obtain a copy of the Git repo on the fly and not rely on the build system making one locally available.. 
+
+Enter: **Dynamically Obtained Repo's**
 
 ## Tell GitVersion.exe how to obtain your repository
 
-Unless you tell GitVersion.exe how to obtain your git repository, it will assume that the Git repository is already available locally to the process - i.e it will assume there is allready a ".git" folder present, and it will use it.
+Unless you tell GitVersion.exe how to obtain the Git repository, it will assume that the Git repository is already available locally to the process - i.e. it will assume there is already a ".git" folder present, and it will use it.
 
-To tell GitVersion.exe to obtain your repository on the fly, you need to call GitVersion.exe with the following arguments:
+To tell GitVersion.exe to obtain the repository on the fly, you need to call `GitVersion.exe` with the following arguments:
 
 * /url [the url of your git repo]
 * /u [authentication username]
@@ -20,8 +22,8 @@ To tell GitVersion.exe to obtain your repository on the fly, you need to call Gi
 
 Please note that these arguments and there usage are described [here.](https://github.com/ParticularLabs/GitVersion/wiki/Command-Line-Tool)
 
-Also, unless you specify the argument for the particular branch name that GitVersion.exe should use, GitVersion will **default to using whatever the default branch is for the repo** in question (usually `master`)
+Also, unless you specify the argument for the particular branch name that GitVersion.exe should use, GitVersion will default to using whatever the default branch is for the repo in question (usually `master`)
 
-To be explicit about which branch GitVersion.exe should use, you should use the following argument:
+To be explicit about which branch GitVersion.exe should use, you should also pass in the following argument:
 
 * /b [branch name]
