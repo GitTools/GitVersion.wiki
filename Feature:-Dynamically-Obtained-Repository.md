@@ -6,7 +6,7 @@ _But did you know_ that in some circumstances, you may find that when your code 
 
 For an example of one such circumstance, you can have a read about [Team City's checkout mode: Automatically on Server](https://confluence.jetbrains.com/display/TCD7/VCS+Checkout+Mode) 
 
-So `how is GitVersion meant to work in that scenario?` - well it needs to be able to obtain a copy of your Git repo on the fly and not rely on the build system for this.. and that't what this feature enables.
+So `how is GitVersion meant to work in that scenario?` - well it needs to be able to obtain a copy of the Git repo on the fly and not rely on the build system making one locally available.. and that't what this feature enables.
 
 ## Tell GitVersion.exe how to obtain your repository
 
