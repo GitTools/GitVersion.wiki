@@ -1,0 +1,27 @@
+Be mentally prepared for this statement: GitVersion.exe requires access to the Git repository in order to do / infer all the lovely things that it does.
+
+Well maybe that's not so much of a revelation..
+
+_But did you know_ that in some circumstances, you may find that when your code is built, the build process isn't aware of the Git repository at all - i.e _there is no Git Repository available locally to the build!_
+
+For an example of one such circumstance, you can have a read about [Team City's checkout mode: Automatically on Server](https://confluence.jetbrains.com/display/TCD7/VCS+Checkout+Mode) 
+
+So `how's GitVersion meant to work in that scenario? - well it needs to be able to obtain a copy of your Git repo on the fly and not rely on the build system for this.. and that't what this feature enables.
+
+## Tell GitVersion.exe how to obtain your repository
+
+Unless you tell GitVersion.exe how to obtain your git repository, it will assume that the Git repository is already available locally to the process - i.e it will assume there is allready a ".git" folder present, and it will use it.
+
+To tell GitVersion.exe to obtain your repository on the fly, you need to call GitVersion.exe with the following arguments:
+
+* /url [the url of your git repo]
+* /u [authentication username]
+* /p [authentication password]
+
+Please note that these arguments and there usage are described [here.](https://github.com/ParticularLabs/GitVersion/wiki/Command-Line-Tool)
+
+Also, unless you specify the argument for the particular branch name that GitVersion.exe should use, GitVersion will **default to using whatever the default branch is for the repo** in question (usually `master`)
+
+To be explicit about which branch GitVersion.exe should use, you should use the following argument:
+
+* /b [branch name]
