@@ -4,7 +4,7 @@ Various people are actively using GitVersion, and taking advantage of the automa
 * [ChocolateyGUI](https://github.com/chocolatey/ChocolateyGUI)
 * [Daidalos.NET](https://github.com/froko/Daidalos.NET)
 * [GitLink](github.com/CatenaLogic/GitLink)
-* [Orc.* packages)(https://github.com/wildgums?query=orc)
+* [Orc.* packages](https://github.com/wildgums?query=orc)
 * [Orchestra](https://github.com/wildgums/orchestra)
 * [WeavR](https://github.com/WeavR/WeavR)
 
