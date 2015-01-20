@@ -29,4 +29,4 @@ NB: In Team City, the VCS branch is available from a configuration parameter wit
 
 `teamcity.build.vcs.branch.<VCS root ID>`
 
-Where <VCS root ID> is the `VCS root ID` as described on the Configuring `VCS Roots` page.
+Where `<VCS root ID>` is the `VCS root ID` as described on the Configuring `VCS Roots` page.
