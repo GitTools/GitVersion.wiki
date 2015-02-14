@@ -11,7 +11,8 @@
 [Why GitVersion](https://github.com/Particular/GitVersion/wiki/Advantages-of-GitVersion)  
 [GitVersion Variables](https://github.com/Particular/GitVersion/wiki/Variables)  
 [Choosing a branching strategy](https://github.com/Particular/GitVersion/wiki/Choosing-branching-strategy)  
-[Who is using GitVersion?](https://github.com/ParticularLabs/GitVersion/wiki/Who-is-using-GitVersion%3F)
+[Who is using GitVersion?](https://github.com/ParticularLabs/GitVersion/wiki/Who-is-using-GitVersion%3F)  
+[Dynamic Repositories](https://github.com/ParticularLabs/GitVersion/wiki/Feature:-Dynamically-Obtained-Repository)
  
 **GitFlow**  
  - [Intro](https://github.com/Particular/GitVersion/wiki/GitFlow)
