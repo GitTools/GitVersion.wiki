@@ -23,6 +23,10 @@ Continue working as usual and when you release/deploy, tag the branch/release `v
 
 If you want to bump up the major or minor version, create a text file in the root directory named NextVersion.txt and inside of it on a single line enter the version number that you want your next release to be.  e.g., `2.0`.
 
-## Why is AssemblyVersion only set to Major.Minor ?
+## Why is AssemblyVersion only set to Major.Minor?
 
 This is a common approach that gives you the ability to roll out hot fixes to your assembly without breaking existing applications that may be referencing it. You are still able to get the full version number if you need to by looking at its file version number.
+
+## My Git repository requires authentication. What do I do?
+
+Set the environmental variables `GITVERSION_REMOTE_USERNAME` and `GITVERSION_REMOTE_PASSWORD` before the build is initiated. 
