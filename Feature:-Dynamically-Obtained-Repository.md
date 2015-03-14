@@ -20,6 +20,7 @@ To tell GitVersion.exe to obtain the repository on the fly, you need to call `Gi
 * /u [authentication username]
 * /p [authentication password]
 * /b [branch name]
+* /c [commit id]
 
 Please note that these arguments (and their usage) are described [here.](https://github.com/ParticularLabs/GitVersion/wiki/Command-Line-Tool)
 
