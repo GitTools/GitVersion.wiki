@@ -1,1 +1,0 @@
-Information about the GitVersionConfig.yaml config file
